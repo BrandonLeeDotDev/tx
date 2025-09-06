@@ -1,0 +1,5 @@
+type,client,tx,amount
+deposit,1,8,150.000002
+withdrawal,1,7,10.0
+deposit,1,8,150.0
+withdrawal,1,9,40.0
